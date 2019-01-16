@@ -14,4 +14,4 @@ service network restart
 ### 禁用防火墙
 systemctl disable firewalld
 
-## 无密码通讯
+## 密钥通讯
