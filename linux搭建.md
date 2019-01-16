@@ -13,3 +13,5 @@ rm -f /etc/udev/rules.d/70-persistent-ipoib.rules
 service network restart
 ### 禁用防火墙
 systemctl disable firewalld
+
+## 无密码通讯
