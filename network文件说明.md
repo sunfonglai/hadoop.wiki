@@ -1,7 +1,7 @@
 TYPE=Ethernet  
 PROXY_METHOD=none  
 BROWSER_ONLY=no  
- #修改问静态
+ #修改问静态  
 BOOTPROTO=static  
 DEFROUTE=yes  
 IPV4_FAILURE_FATAL=no  
@@ -14,7 +14,7 @@ NAME=ens33
 UUID=d1e27b7b-01b2-419e-8f7b-3172f32ada67  
 DEVICE=ens33  
 ONBOOT=yes  
- #新增部分
+ #新增部分  
 IPADDR=192.168.29.150  
 GATEWAY=192.168.29.1  
 NETMASK=255.255.255.0  
