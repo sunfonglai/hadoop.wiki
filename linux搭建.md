@@ -6,6 +6,7 @@
 /etc/sysconfig/network-scripts/
 ### [文件说明](https://github.com/sunfonglai/hadoop/wiki/network%E6%96%87%E4%BB%B6%E8%AF%B4%E6%98%8E)
 详情查看链接
-
+### 删除MAC地址绑定文件
+rm -f /etc/udev/rules.d/70-persistent-ipoib.rules
 ### 重启网卡
 service network restart
