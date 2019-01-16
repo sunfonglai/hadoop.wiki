@@ -10,7 +10,9 @@ IPV6_AUTOCONF=yes
 IPV6_DEFROUTE=yes  
 IPV6_FAILURE_FATAL=no  
 IPV6_ADDR_GEN_MODE=stable-privacy  
-NAME=ens33
+NAME=ens33  
+***
+
  #删除  由于虚拟机是复制生成的，每一张网卡绑定一个MAC地址，要变换虚拟机的MAC
  #UUID=d1e27b7b-01b2-419e-8f7b-3172f32ada67  
 DEVICE=ens33  
@@ -19,3 +21,5 @@ ONBOOT=yes
 IPADDR=192.168.29.150  
 GATEWAY=192.168.29.1  
 NETMASK=255.255.255.0  
+
+***
