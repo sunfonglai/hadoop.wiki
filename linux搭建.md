@@ -15,3 +15,7 @@ service network restart
 systemctl disable firewalld
 
 ## 密钥通讯
+###生成密钥
+ssh-keygen -t rsa
+ssh-copy-id -i hadoop1
+
