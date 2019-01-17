@@ -1,6 +1,7 @@
 # 描述
-*  hadoop版本：
+*  hadoop版本：cdh5.9.3
 *  linux版本： 7
+* jdk:1.8.202 x64
 
 # 目录
 1. [安装须知](https://github.com/sunfonglai/hadoop/wiki/%E5%AE%89%E8%A3%85%E9%A1%BB%E7%9F%A5)
