@@ -16,6 +16,6 @@ systemctl disable firewalld
 
 ## 免密通讯
 ### 生成密钥
-ssh-keygen -t rsa
+ssh-keygen -t rsa  
 ssh-copy-id -i hadoop1
 
